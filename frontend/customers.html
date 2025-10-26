@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Customers</title>
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+</head>
+<body>
+  <header>
+    <h1>Customers</h1>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="products.html">Products</a>
+      <a href="customers.html">Customers</a>
+      <a href="bills.html">Create Bill</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Add Customer</h2>
+      <form id="add-customer-form">
+        <label>Name <input name="name" required></label>
+        <label>Phone <input name="phone"></label>
+        <label>Email <input name="email" type="email"></label>
+        <label>Address <input name="address"></label>
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Customers List</h2>
+      <table id="customers-table">
+        <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Email</th><th>Actions</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
